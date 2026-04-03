@@ -12,7 +12,7 @@ export const getContactEmailTemplate = (data: IContact) => {
         <tr>
           <td style="background-color: ${brandColor}; padding: 30px; text-align: center;">
             <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.5px;">New Admission Inquiry</h1>
-            <p style="color: #ffedd5; margin: 5px 0 0 0; font-size: 14px;">Apex Academy Management System</p>
+            <p style="color: #ffedd5; margin: 5px 0 0 0; font-size: 14px;">Dream Gurukul Website Enquiry</p>
           </td>
         </tr>
 
@@ -40,7 +40,7 @@ export const getContactEmailTemplate = (data: IContact) => {
               <tr>
                 <td style="padding: 12px 0; border-bottom: 1px solid #f1f5f9; font-size: 12px; text-transform: uppercase; color: #94a3b8; font-weight: bold;">Interested In</td>
                 <td style="padding: 12px 0; border-bottom: 1px solid #f1f5f9; font-size: 15px; font-weight: 700; color: #1e293b;">
-                  <span style="background-color: #fff7ed; color: #ea580c; padding: 4px 10px; border-radius: 6px; border: 1px solid #ffedd5;">${course}</span>
+                  <span style="background-color: #fff7ed; color: #ea580c; padding: 4px 10px; border-radius: 6px; border: 1px solid #ffedd5;">${course} Course</span>
                 </td>
               </tr>
             </table>

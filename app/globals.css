@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary-50: #fff7ed;
+    --color-primary-100: #ffedd4;
+    --color-primary-200: #ffd6a7;
+    --color-primary-300: #ffb86a;
+    --color-primary-400: #ff8904;
+    --color-primary-500: #ff6900;
+    --color-primary-600: #f54900;
+    --color-primary-700: #ca3500;
+    --color-primary-800: #9f2d00;
+    --color-primary-900: #7e2a0c;
+    --color-primary-950: #441306;
+
+    --color-success-50: #f0fdf4;
+    --color-success-100: #dcfce7;
+    --color-success-200: #b9f8cf;
+    --color-success-300: #7bf1a8;
+    --color-success-400: #05df72;
+    --color-success-500: #00c950;
+    --color-success-600: #00a63e;
+    --color-success-700: #008236;
+    --color-success-800: #016630;
+    --color-success-900: #0d542b;
+    --color-success-950: #032e15;
+
+    @keyframes infinite-scroll {
+        from {
+            transform: translateX(0);
+        }
+        to {
+            transform: translateX(-50%);
+        }
+    }
+
+    /* Create the utility class */
+    --animate-infinite-scroll: infinite-scroll 25s linear infinite;
+}
+
+:root {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply bg-white text-slate-900;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+.input {
+    @apply focus:ring-primary-500 focus:border-primary-500 w-full rounded-lg border border-slate-300 bg-white p-3 text-slate-900 transition-all outline-none focus:ring disabled:cursor-default disabled:border-transparent disabled:bg-transparent disabled:px-0 disabled:font-medium disabled:text-slate-700;
+}
+
+.orange-gradient-text {
+    @apply from-primary-600 to-primary-400 bg-linear-to-r bg-clip-text text-transparent;
+}
+
+.infinite-scroll {
+    display: flex;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+}
+
+@keyframes scroll {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.__react_modal_image__modal_container {
+    height: 100dvh !important;
+}

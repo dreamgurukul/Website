@@ -1,5 +1,4 @@
 import Footer from "@/components/Footer";
-import Loading from "@/components/Loading";
 import Navbar from "@/components/Navbar";
 import { defaultBasicInfo } from "@/data/data";
 import AppProvider from "@/providers/AppProvider";
@@ -38,11 +37,9 @@ export default function RootLayout({
             >
                 <AppProvider>
                     <Toaster position="top-center" reverseOrder={false} />
-                    <Loading>
-                        <Navbar />
-                        {children}
-                        <Footer />
-                    </Loading>
+                    <Navbar />
+                    {children}
+                    <Footer />
                 </AppProvider>
             </body>
         </html>

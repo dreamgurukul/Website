@@ -37,6 +37,7 @@ const Navbar = () => {
                         { name: "About Us", id: "about" },
                         { name: "Courses", id: "courses" },
                         { name: "Gallery", id: "gallery" },
+                        { name: "Blogs", id: "blogs" },
                         { name: "Contact", id: "contact" },
                     ].map((nav) => (
                         <Link
@@ -80,6 +81,7 @@ const Navbar = () => {
                                 { name: "About Us", id: "about" },
                                 { name: "Courses", id: "courses" },
                                 { name: "Gallery", id: "gallery" },
+                                { name: "Blogs", id: "blogs" },
                                 { name: "Contact", id: "contact" },
                             ].map((nav) => (
                                 <Link

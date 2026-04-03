@@ -1,5 +1,4 @@
-import { ArrowLeft, FileQuestion, Home } from "lucide-react";
-import Link from "next/link";
+import { FileQuestion } from "lucide-react";
 
 export default function NotFound() {
     return (
@@ -22,27 +21,6 @@ export default function NotFound() {
                     <p className="text-sm leading-relaxed text-slate-500">
                         The section you are looking for doesn&#39;t exist or has
                         been moved. Check the URL or return to the dashboard.
-                    </p>
-                </div>
-                <div className="flex flex-col gap-3">
-                    <Link
-                        href="/admin/basic-info"
-                        className="bg-primary-500 hover:bg-primary-400 shadow-primary-200 flex w-full items-center justify-center gap-2 rounded-xl px-6 py-3 font-bold text-white shadow-lg transition-all"
-                    >
-                        <Home size={18} />
-                        Go to Dashboard
-                    </Link>
-                    <Link
-                        href="/"
-                        className="flex w-full items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3 font-semibold text-slate-600 transition-all hover:bg-slate-50"
-                    >
-                        <ArrowLeft size={18} />
-                        View Website
-                    </Link>
-                </div>
-                <div className="pt-4">
-                    <p className="text-[10px] font-medium tracking-widest text-slate-400 uppercase">
-                        Apex Academy Management System
                     </p>
                 </div>
             </div>

@@ -18,7 +18,7 @@ function Footer() {
                         className="flex cursor-pointer items-center gap-2"
                         href="/"
                     >
-                        <div className="flex h-18 w-50 justify-center">
+                        <div className="flex h-18 w-50 justify-center rounded-xl bg-white p-2">
                             <Image
                                 src={basicInfo.logo}
                                 alt={basicInfo.name}
@@ -54,7 +54,7 @@ function Footer() {
                 </div>
                 <div>
                     <h4 className="text-primary-500 mb-6 font-bold tracking-widest uppercase">
-                        Stay Updated
+                        Follow Us On
                     </h4>
                     <div className="flex gap-4">
                         {basicInfo.socialMedia.instagram && (

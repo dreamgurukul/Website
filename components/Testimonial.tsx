@@ -12,7 +12,7 @@ const Testimonials = () => {
                     &#34;What Our Students Say&#34;
                 </h2>
                 <div className="relative flex overflow-hidden mask-[linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]">
-                    <div className="animate-infinite-scroll flex gap-8 py-4 hover:[animation-play-state:paused]">
+                    <div className="animate-infinite-scroll flex gap-8 py-4 select-none hover:[animation-play-state:paused] active:[animation-play-state:paused]">
                         {scrollItems.map((t, i) => (
                             <div
                                 key={i}

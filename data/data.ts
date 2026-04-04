@@ -80,7 +80,7 @@ export const defaultFaculties = [
     {
         name: "Dr. RK Sharma",
         subject: "Physics HOD",
-        experience: "15+ Yrs Exp",
+        experience: "10+ Yrs Exp",
         image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400",
     },
     {
@@ -161,7 +161,7 @@ export const defaultAbout: IAbout = {
         'Since its founding in 2015, Dream Gurukul has been a dedicated sanctuary for academic excellence, guiding over 1500+ students toward their professional dreams. We specialize in a holistic educational journey that begins with Pre-foundation and School Academics, evolving into high-intensity coaching for IIT-JEE and NEET. By combining traditional "Gurukul" mentorship with modern competitive strategies, we provide the trusted guidance and quality education necessary to turn hard work into proven results.',
     points: [
         {
-            head: "15+ Years Excellence",
+            head: "10+ Years Excellence",
             text: "A decade-plus legacy of academic leadership. Providing trusted guidance to scholars since 2015.",
         },
         {

@@ -14,12 +14,13 @@ import "swiper/css/pagination";
 const Hero = () => {
     const { basicInfo, heroData } = useAppContext();
     return (
-        <section className="relative flex min-h-[90vh] items-center overflow-hidden px-6 pt-16 pb-12 lg:pt-32 lg:pb-16">
+        <section className="relative flex min-h-[90vh] items-center overflow-hidden overflow-x-hidden px-6 pt-24 pb-12 lg:pt-32 lg:pb-16">
             <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6 }}
+                    className="order-2 lg:order-1"
                 >
                     {heroData.isAdmissionOpen && (
                         <span className="bg-primary-100 text-primary-700 mb-6 inline-block rounded-full px-4 py-1.5 text-xs font-black tracking-widest uppercase">
@@ -68,7 +69,7 @@ const HeroCarousel = ({ images }: { images: string[] }) => {
         <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="group relative hidden w-full max-w-2xl lg:block"
+            className="group relative order-1 mx-auto w-full max-w-2xl px-2 sm:px-0 lg:order-2"
         >
             <Swiper
                 modules={[Navigation, Autoplay, Pagination]}
@@ -78,39 +79,61 @@ const HeroCarousel = ({ images }: { images: string[] }) => {
                 pagination={{ clickable: true }}
                 autoplay={{ delay: 5000 }}
                 loop={true}
-                className="custom-swiper overflow-hidden rounded-3xl border-12 border-white shadow-2xl"
+                className="custom-swiper w-[calc(100vw-3rem)] overflow-hidden rounded-2xl border-4 border-white shadow-2xl sm:rounded-3xl sm:border-12 md:w-auto"
             >
                 {images.map((img, index) => (
                     <SwiperSlide key={index}>
-                        <Image
-                            src={img}
-                            className="h-125 w-full object-contain"
-                            alt={`Slide ${index}`}
-                            width={800} // Set proper dimensions for optimization
-                            height={500}
-                            priority={index === 0}
-                        />
+                        <div className="relative h-75 w-full sm:h-50 md:h-125">
+                            <Image
+                                src={img}
+                                className="h-full w-full object-contain"
+                                alt={`Slide ${index}`}
+                                fill
+                                sizes="(max-width: 768px) 100vw, 800px"
+                                priority={index === 0}
+                            />
+                        </div>
                     </SwiperSlide>
                 ))}
             </Swiper>
             <style jsx global>{`
                 :root {
                     --swiper-theme-color: #000;
-                    --swiper-navigation-size: 24px;
+                    --swiper-navigation-size: 20px;
                 }
+
+                /* MOBILE FIX: Hide navigation arrows on touch devices (mobile) */
+                /* and only show them on desktop hover */
                 .custom-swiper .swiper-button-next,
                 .custom-swiper .swiper-button-prev {
-                    width: 50px;
-                    height: 50px;
+                    width: 40px;
+                    height: 40px;
                     opacity: 0;
+                    transition: all 0.3s ease;
                 }
+
+                @media (max-width: 640px) {
+                    .custom-swiper .swiper-button-next,
+                    .custom-swiper .swiper-button-prev {
+                        display: none; /* Hide arrows on mobile to prevent overflow */
+                    }
+                }
+
                 .group:hover .swiper-button-next,
                 .group:hover .swiper-button-prev {
                     opacity: 1;
                 }
+
                 .custom-swiper .swiper-button-next:after,
                 .custom-swiper .swiper-button-prev:after {
+                    font-size: 18px;
                     font-weight: bold;
+                }
+
+                /* Adjust pagination dots for mobile */
+                .swiper-pagination-bullet {
+                    width: 8px;
+                    height: 8px;
                 }
             `}</style>
         </motion.div>

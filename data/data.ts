@@ -245,6 +245,6 @@ export const defaultCourses: ICourse[] = [
     },
 ];
 
-export const defaultGalleryImages: string[] = Array.from({ length: 50 }).map(
+export const defaultGalleryImages: string[] = Array.from({ length: 38 }).map(
     (_, i) => `/images/gallery/${i + 1}.jpg`,
 );

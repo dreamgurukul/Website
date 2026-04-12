@@ -16,7 +16,7 @@ const Navbar = () => {
 
     return (
         <nav className="border-primary-100 fixed top-0 z-100 w-full border-b bg-white/90 backdrop-blur-md">
-            <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:h-20 md:px-0">
+            <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:h-20">
                 <Link
                     className="flex cursor-pointer items-center gap-2"
                     href="/"

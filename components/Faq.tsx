@@ -1,3 +1,4 @@
+import { defaultBasicInfo } from "@/data/data";
 import { useAppContext } from "@/providers/AppProvider";
 import { ChevronDown } from "lucide-react";
 
@@ -12,7 +13,8 @@ const FAQs = () => {
                         Common Questions
                     </h2>
                     <p className="text-slate-400">
-                        Everything you need to know about Apex Academy
+                        Everything you need to know about{" "}
+                        {defaultBasicInfo.name}
                     </p>
                 </div>
                 <div className="space-y-4">

@@ -7,7 +7,7 @@ const Faculty = () => {
     const { faculties } = useAppContext();
 
     return (
-        <section className="px-6 py-24">
+        <section className="hidden px-6 py-24">
             <div className="mx-auto max-w-7xl">
                 <SectionTitle title="Meet Our Experts" sub="Faculty Members" />
                 <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">

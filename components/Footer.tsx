@@ -40,6 +40,7 @@ function Footer() {
                             { name: "About Us", id: "about" },
                             { name: "Courses", id: "courses" },
                             { name: "Gallery", id: "gallery" },
+                            { name: "Blogs", id: "blogs" },
                             { name: "Contact", id: "contact" },
                         ].map((n) => (
                             <Link

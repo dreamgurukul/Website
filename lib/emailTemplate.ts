@@ -59,7 +59,7 @@ export const getContactEmailTemplate = (data: IContact) => {
         <tr>
           <td style="padding: 20px; text-align: center; background-color: #f8fafc; border-top: 1px solid #f1f5f9;">
             <p style="margin: 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px;">
-              Sent from Apex Academy Official Website
+              Sent from Dream Gurukul Official Website
             </p>
           </td>
         </tr>

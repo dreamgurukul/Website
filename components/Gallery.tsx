@@ -38,7 +38,7 @@ const Gallery = () => {
                         >
                             <Image
                                 src={url}
-                                alt={`Apex Academy Gallery ${index + 1}`}
+                                alt={`Image ${index + 1}`}
                                 className="w-full rounded-3xl object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                                 width={0}
                                 height={0}

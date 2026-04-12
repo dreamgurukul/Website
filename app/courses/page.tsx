@@ -30,7 +30,7 @@ function CoursesPage() {
                                             {course.title}
                                         </h3>
                                         {course.target && (
-                                            <span className="text-primary-500 ring-primary-100 mt-3 inline-block rounded-full bg-white px-3 py-1.5 text-[10px] font-black tracking-[0.2em] uppercase shadow-sm ring-1">
+                                            <span className="text-primary-500 ring-primary-100 mt-3 inline-block rounded-full bg-white px-3 py-1.5 text-[15px] font-black tracking-[0.2em] uppercase shadow-sm ring-1">
                                                 Target: {course.target}
                                             </span>
                                         )}

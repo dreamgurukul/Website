@@ -9,7 +9,7 @@ const Testimonials = () => {
         <section className="overflow-hidden bg-slate-50 px-6 py-24">
             <div className="mx-auto max-w-7xl">
                 <h2 className="mb-16 text-center text-5xl leading-tight font-black text-slate-800 italic">
-                    &#34;What Our Students Say&#34;
+                    &#34;What People Say&#34;
                 </h2>
                 <div className="relative flex overflow-hidden mask-[linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]">
                     <div className="animate-infinite-scroll flex gap-8 py-4 select-none hover:[animation-play-state:paused] active:[animation-play-state:paused]">

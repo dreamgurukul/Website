@@ -21,7 +21,7 @@ export const defaultBasicInfo: IBasicInfo = {
 export const defaultHeroData: IHero = {
     heading: "Secure Your Seat in the Top Tier",
     subHeading:
-        "10 years of quality education. 1500+ trusted stories. One destination for IIT-JEE, NEET, and Academic mastery. Start your success story today.",
+        "10 years of quality education. 1500+ trusted stories. One destination for IIT-JEE, NEET, Oympiads and Academic mastery. Start your success story today.",
     images: Array.from({ length: 7 }).map(
         (_, i) => `/images/posters/${i + 1}.jpeg`,
     ),
@@ -31,14 +31,20 @@ export const defaultHeroData: IHero = {
 export const defaultProcesses = [
     {
         title: "Enrollment",
-        desc: "Diagnostic test to understand student level.",
+        desc: "Diagnostic assessment to determine current student standing.",
     },
     {
         title: "Learning",
-        desc: "Concept building with expert faculty.",
+        desc: "Concept building sessions with our expert faculty members.",
     },
-    { title: "Testing", desc: "Daily mock exams and AI analysis." },
-    { title: "Success", desc: "Final revision and exam strategy." },
+    {
+        title: "Testing",
+        desc: "Periodic mock exams with detailed AI performance analysis.",
+    },
+    {
+        title: "Success",
+        desc: "Final revision modules and strategic exam day preparation.",
+    },
 ];
 
 export const defaultMentorship = {
@@ -128,7 +134,7 @@ export const defaultTestimonials = [
 export const defaultFAQ = [
     {
         question: "Which courses are offered at Dream Gurukul?",
-        answer: "We provide comprehensive coaching for IIT-JEE (Main & Advanced), NEET, and Olympiads. Additionally, we offer Foundation and Pre-foundation courses (Classes 6th–10th) to build strong concepts early, along with dedicated support for regular School Academics.",
+        answer: "We provide comprehensive coaching for IIT-JEE (Main & Advanced) (11-12th) and 12th Pass, NEET, and Olympiads. Additionally, we offer Foundation and Pre-foundation courses (Classes 6th–10th) to build strong concepts early, along with dedicated support for regular School Academics.",
     },
     {
         question: "Do you provide demo classes for new students?",
@@ -146,11 +152,11 @@ export const defaultFAQ = [
     {
         question:
             "How do you keep parents informed about a student's progress?",
-        answer: "Trust is the foundation of our center. We maintain transparent communication with over 1500+ parents through regular Performance Reports, attendance alerts, and scheduled Parent-Teacher Meetings (PTMs) to discuss the child’s strengths and areas for improvement.",
+        answer: "Trust is the foundation of our center. We maintain transparent communication with parents through regular Performance Reports, attendance alerts, and scheduled Parent-Teacher Meetings (PTMs) to discuss the child’s strengths and areas for improvement.",
     },
     {
         question: "Is the study material included in the course fee?",
-        answer: "Yes, it is fully included. At Dream Gurukul, we provide a complete set of professionally curated study materials for every student enrolled in our IIT-JEE, NEET, Foundation, and Pre-foundation programs.",
+        answer: `Yes, it is fully included. At ${defaultBasicInfo.name}, we provide a complete set of professionally curated study materials for every student enrolled in our IIT-JEE, NEET, Foundation, Olympiads and Pre-foundation programs.`,
     },
 ];
 
@@ -158,7 +164,7 @@ export const defaultAbout: IAbout = {
     title: "Who We Are",
     subtitle: `The ${defaultBasicInfo.name} Story`,
     description:
-        'Since its founding in 2015, Dream Gurukul has been a dedicated sanctuary for academic excellence, guiding over 1500+ students toward their professional dreams. We specialize in a holistic educational journey that begins with Pre-foundation and School Academics, evolving into high-intensity coaching for IIT-JEE and NEET. By combining traditional "Gurukul" mentorship with modern competitive strategies, we provide the trusted guidance and quality education necessary to turn hard work into proven results.',
+        'Since its founding in 2015, Dream Gurukul has been a dedicated sanctuary for academic excellence, guiding over 1500+ students toward their professional dreams. We specialize in a holistic educational journey that begins with Pre-foundation and School Academics, evolving into high-intensity coaching for IIT-JEE, NEET and Olympiads. By combining traditional "Gurukul" mentorship with modern competitive strategies, we provide the trusted guidance and quality education necessary to turn hard work into proven results.',
     points: [
         {
             head: "10+ Years Excellence",

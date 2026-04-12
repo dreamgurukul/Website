@@ -54,7 +54,7 @@ const About = () => {
                             <Image
                                 src={about.image}
                                 className="relative z-10 aspect-4/5 w-full rounded-[3.5rem] object-cover shadow-2xl transition-transform duration-500 hover:rotate-1 lg:aspect-auto"
-                                alt="Apex Academy Campus"
+                                alt="Dream Gurukul Academy"
                                 height={450}
                                 width={450}
                             />

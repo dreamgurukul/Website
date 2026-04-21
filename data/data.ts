@@ -52,7 +52,7 @@ export const defaultMentorship = {
     subTitle: "Mentorship",
     description:
         "Every student is unique. Our mentors ensure you get personalized attention for your specific goals, helping you overcome challenges with tailored strategies.",
-    image: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800",
+    image: "/images/mentorship.jpg",
 };
 
 export const defaultAchievers = [
@@ -192,7 +192,7 @@ export const defaultAbout: IAbout = {
         },
     ],
     successRate: "95%",
-    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800",
+    image: "/images/about.jpg",
 };
 
 export const defaultCourses: ICourse[] = [
@@ -245,6 +245,6 @@ export const defaultCourses: ICourse[] = [
     },
 ];
 
-export const defaultGalleryImages: string[] = Array.from({ length: 38 }).map(
+export const defaultGalleryImages: string[] = Array.from({ length: 42 }).map(
     (_, i) => `/images/gallery/${i + 1}.jpg`,
 );

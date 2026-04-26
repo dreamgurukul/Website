@@ -63,7 +63,7 @@ export const defaultAchievers = [
     },
     {
         name: "Parth Jaiswal",
-        rank: "IIT-JEE Advance RANK - 3300",
+        rank: "IIT-JEE Advance RANK - 3300 \n IIT-BHU",
         image: "/images/achievers/parth-jaiswal.png",
     },
     {
@@ -78,12 +78,22 @@ export const defaultAchievers = [
     },
     {
         name: "Mukul Gupta",
-        rank: "JEE Advance Rank - 4079",
+        rank: "JEE Advance Rank - 4079 \n BITS Pilani",
         image: "/images/achievers/mukul-gupta.png",
     },
     {
+        name: "Prakash Singh",
+        rank: "GEN- EWS Rank - 633, AIR - 5485, 645/720, GSVM Medical College, Kanpur",
+        image: "/images/achievers/prakash-singh.png",
+    },
+    {
+        name: "Sandeep Kumar",
+        rank: "NEET- 845 \n Dr. R.M.L Medical College",
+        image: "/images/achievers/sandeep-kumar.png",
+    },
+    {
         name: "Zoya Salim",
-        rank: "District Topper - 97.6% in 12th PCB",
+        rank: "District Topper \n97.6% in 12th PCB",
         image: "/images/achievers/zoya-salim.png",
     },
     {

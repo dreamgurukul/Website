@@ -30,7 +30,7 @@ const Achievers = () => {
                                 width={256}
                             />
                             <h4 className="mb-1 text-xl font-bold">{a.name}</h4>
-                            <div className="bg-primary-100 text-primary-700 mb-2 inline-block rounded-full px-3 py-1 text-sm font-black">
+                            <div className="bg-primary-100 text-primary-700 mb-2 inline-block rounded-full px-3 py-1 text-sm font-black whitespace-pre-wrap">
                                 {a.rank}
                             </div>
                         </motion.div>

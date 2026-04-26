@@ -54,7 +54,6 @@ export interface IAchiever {
     name: string;
     rank: string;
     image: string;
-    batch?: string;
 }
 
 export interface IFaculty {

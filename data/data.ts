@@ -57,28 +57,54 @@ export const defaultMentorship = {
 
 export const defaultAchievers = [
     {
-        name: "Aarav Sharma",
-        rank: "AIR 245 (JEE Adv)",
-        image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400",
-        batch: "2021-22",
+        name: "Akash Yadav",
+        rank: "NIT Allahabad",
+        image: "/images/achievers/akash-yadav.png",
     },
     {
-        name: "Neha Verma",
-        rank: "AIR 512 (NEET)",
-        image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
-        batch: "2021-22",
+        name: "Parth Jaiswal",
+        rank: "IIT-JEE Advance RANK - 3300",
+        image: "/images/achievers/parth-jaiswal.png",
     },
     {
-        name: "Rohan Patel",
-        rank: "AIR 780 (JEE Main)",
-        image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400",
-        batch: "2022-23",
+        name: "Abhidyum Tyagi",
+        rank: "JEE Advance Rank - 1654",
+        image: "/images/achievers/abhidyum-tyagi.png",
     },
     {
-        name: "Ananya Singh",
-        rank: "State Rank 12",
-        image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400",
-        batch: "2022-23",
+        name: "Aditya Gupta",
+        rank: "NIT Durgapur",
+        image: "/images/achievers/aditya-gupta.png",
+    },
+    {
+        name: "Mukul Gupta",
+        rank: "JEE Advance Rank - 4079",
+        image: "/images/achievers/mukul-gupta.png",
+    },
+    {
+        name: "Zoya Salim",
+        rank: "District Topper - 97.6% in 12th PCB",
+        image: "/images/achievers/zoya-salim.png",
+    },
+    {
+        name: "Jahnvi Singh",
+        rank: "96% in class 10th",
+        image: "/images/achievers/jahnvi-singh.png",
+    },
+    {
+        name: "Naitik Tiwari",
+        rank: "96% in class 10th",
+        image: "/images/achievers/naitik-tiwari.png",
+    },
+    {
+        name: "Aryan Sinha",
+        rank: "95.2% in class 10th",
+        image: "/images/achievers/aryan-sinha.png",
+    },
+    {
+        name: "Abhishek Yadav",
+        rank: "95% in class 10th",
+        image: "/images/achievers/abhishek-yadav.png",
     },
 ];
 

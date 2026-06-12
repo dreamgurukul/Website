@@ -22,7 +22,7 @@ export const defaultHeroData: IHero = {
     heading: "Secure Your Seat in the Top Tier",
     subHeading:
         "10 years of quality education. 1500+ trusted stories. One destination for IIT-JEE, NEET, Oympiads and Academic mastery. Start your success story today.",
-    images: Array.from({ length: 7 }).map(
+    images: Array.from({ length: 8 }).map(
         (_, i) => `/images/posters/${i + 1}.jpeg`,
     ),
     isAdmissionOpen: true,
@@ -281,6 +281,6 @@ export const defaultCourses: ICourse[] = [
     },
 ];
 
-export const defaultGalleryImages: string[] = Array.from({ length: 42 }).map(
+export const defaultGalleryImages: string[] = Array.from({ length: 46 }).map(
     (_, i) => `/images/gallery/${i + 1}.jpg`,
 );
